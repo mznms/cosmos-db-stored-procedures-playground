@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "COSMOS_ENDPOINT": "https://127.0.0.1:8081",
+    "COSMOS_KEY": "C2y6yDjf5/R+ob0N8A7Cgv30VRDJIWEHLM+4QDU5DE2nQ9nDuVTqobD4b8mGGyPMbIZnqyMsEcaGQy67XIw/Jw==",
+    "COSMOS_DATABASE": "ratelimiter",
+    "COSMOS_CONTAINER": "RateLimits",
+    "RATE_LIMIT_REQUESTS": "10",
+    "RATE_LIMIT_WINDOW_SECONDS": "10",
+    "RATE_LIMIT_MODE": "singleKey",
+    "RATE_LIMIT_SHARD_COUNT": "10",
+    "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+  }
+}

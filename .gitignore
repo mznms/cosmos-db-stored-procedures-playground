@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local settings (contains secrets)
+local.settings.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Azure Functions
+bin/
+obj/
+
+# Test results
+coverage/
+*.log
+
+# k6 output
+load-test/results/
+
+# Cosmos DB Emulator
+cosmosdb-emulator.pem
+
+# Deployment info
+infra/deployment-info.json

@@ -1,0 +1,32 @@
+{
+  "name": "distributed-rate-limiter",
+  "version": "1.0.0",
+  "description": "Distributed Rate Limiter using Azure Functions and Cosmos DB",
+  "main": "dist/src/functions/*.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rimraf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start",
+    "test": "jest",
+    "setup:cosmos": "NODE_TLS_REJECT_UNAUTHORIZED=0 tsx scripts/setup-cosmos.ts",
+    "emulator:start": "./scripts/cosmosdb-emulator.sh start",
+    "emulator:stop": "./scripts/cosmosdb-emulator.sh stop",
+    "emulator:status": "./scripts/cosmosdb-emulator.sh status"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.2.0",
+    "@azure/functions": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.x",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
